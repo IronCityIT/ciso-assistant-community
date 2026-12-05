@@ -27,5 +27,5 @@ jobs:
           node-version: '24'
       - run: corepack enable
       - run: corepack pnpm install --frozen-lockfile
-      - run: corepack pnpm run check
       - run: corepack pnpm run build
+      - run: corepack pnpm run check
