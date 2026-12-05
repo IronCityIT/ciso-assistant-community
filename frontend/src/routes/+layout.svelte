@@ -114,7 +114,9 @@
 	});
 </script>
 
-<svelte:head><link rel="icon" href="/favicon.ico" /></svelte:head>
+<svelte:head><link rel="icon" href="/favicon.ico" type="image/x-icon" />
+	<meta name="application-name" content="Ironclad Compliance" />
+	<meta name="theme-color" content="#15120c" /></svelte:head>
 <Dialog components={modalRegistry} />
 <!-- offset clears the ChatWidget button (fixed bottom-6 right-6, 56px) -->
 <Toaster position="bottom-right" offset={{ bottom: 96, right: 24 }} visibleToasts={3} gap={10} />

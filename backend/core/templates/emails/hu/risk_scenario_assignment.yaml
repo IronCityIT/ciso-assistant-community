@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Önhöz rendelték a(z) „${scenario_name}” kockázati forgatókönyvet"
+subject: "Ironclad Compliance: Önhöz rendelték a(z) „${scenario_name}” kockázati forgatókönyvet"
 body: |
   Tisztelt Felhasználó!
 
@@ -11,6 +11,6 @@ body: |
   - Kezelés: ${scenario_treatment}
   - Tartomány: ${folder_name}
 
-  A kockázati forgatókönyv megtekintéséhez és kezeléséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A kockázati forgatókönyv megtekintéséhez és kezeléséhez jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

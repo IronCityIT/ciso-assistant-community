@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Het snelformulier '${response_name}' is heropend"
+subject: "Ironclad Compliance: Het snelformulier '${response_name}' is heropend"
 body: |
   Hallo,
 
@@ -8,6 +8,6 @@ body: |
   - Formulier: ${quick_form_name}
   - Opmerking van de beoordelaar: ${observation}
 
-  Meld u aan op CISO Assistant om uw antwoorden bij te werken: [Formulier openen](${ciso_assistant_url}/quick-form-responses/${response_id})
+  Meld u aan op Ironclad Compliance om uw antwoorden bij te werken: [Formulier openen](${ciso_assistant_url}/quick-form-responses/${response_id})
 
   Bedankt.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: U bent toegevoegd als beoordelaar van '${assessment_name}'"
+subject: "Ironclad Compliance: U bent toegevoegd als beoordelaar van '${assessment_name}'"
 body: |
   Hallo,
 
@@ -11,6 +11,6 @@ body: |
   - Vervaldatum: ${assessment_due_date}
   - Domein: ${folder_name}
 
-  Meld u aan op uw CISO Assistant-portaal om deze audit te beoordelen: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw Ironclad Compliance-portaal om deze audit te beoordelen: [Naar Ironclad Compliance](${ciso_assistant_url})
 
   Bedankt.

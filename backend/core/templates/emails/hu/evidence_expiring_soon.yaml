@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${days_remaining} nap múlva lejáró bizonyíték"
+subject: "Ironclad Compliance: ${days_remaining} nap múlva lejáró bizonyíték"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${evidence_list}
 
-  A bizonyítékok áttekintéséhez és frissítéséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A bizonyítékok áttekintéséhez és frissítéséhez jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

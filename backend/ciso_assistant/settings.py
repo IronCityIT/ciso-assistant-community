@@ -905,7 +905,7 @@ PASSWORD_HASHERS = [
 ]
 
 SPECTACULAR_SETTINGS = {
-    "TITLE": "CISO Assistant API",
+    "TITLE": "Ironclad Compliance API",
     "DESCRIPTION": (
         "Automate your GRC work with the CISO Assistant REST API.\n\n"
         "- **Authentication**: send a personal access token, created from your "

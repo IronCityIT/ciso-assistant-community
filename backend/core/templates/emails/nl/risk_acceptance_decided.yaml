@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Risicoacceptatie '${acceptance_name}': ${decision}"
+subject: "Ironclad Compliance: Risicoacceptatie '${acceptance_name}': ${decision}"
 body: |
   Hallo,
 
@@ -11,6 +11,6 @@ body: |
   - Risicoscenario's: ${risk_scenarios}
   - Domein: ${folder_name}
 
-  Meld u aan op uw CISO Assistant-portaal om het te bekijken: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw Ironclad Compliance-portaal om het te bekijken: [Naar Ironclad Compliance](${ciso_assistant_url})
 
   Bedankt.

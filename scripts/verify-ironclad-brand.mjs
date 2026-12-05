@@ -1,0 +1,17 @@
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import assert from 'node:assert/strict';
+const root = new URL('../', import.meta.url);
+const read = (p) => readFileSync(new URL(p, root), 'utf8');
+const hash = (p) => createHash('sha256').update(readFileSync(new URL(p, root))).digest('hex');
+assert.match(read('LICENSE.md'), /AGPL|Affero|GNU/i);
+assert.equal(hash('frontend/static/ironclad-logo.png'), '1579e077fe3ae467f8461978ccf04d9b46b6d24b15682ebf27ba89ce17953309');
+assert.equal(hash('frontend/static/favicon.ico'), 'c46560b0dd3902d6fdae01eeb5e8c37ce6e60e8d835099d129581af3af084c24');
+assert.match(read('frontend/src/lib/brand.ts'), /Ironclad Compliance/);
+assert.match(read('frontend/src/lib/components/Logo/Logo.svelte'), /BRAND.logoPath/);
+assert.match(read('frontend/ciso-theme.css'), /Ironclad primary palette/);
+assert.match(read('frontend/src/routes/(authentication)/login/+page.svelte'), /BRAND.name/);
+assert.match(read('frontend/src/routes/(app)/+layout.svelte'), /BRAND.name/);
+assert.match(read('frontend/src/routes/+layout.svelte'), /application-name/);
+assert.match(read('frontend/src/routes/(app)/setup-mfa/+page.svelte'), /CISO Assistant/);
+console.log('PASS: license, original logo, favicon, frontend, MFA compatibility');

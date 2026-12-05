@@ -1,4 +1,4 @@
-subject: "CISO Assistant: U bent toegewezen aan '${exception_name}'"
+subject: "Ironclad Compliance: U bent toegewezen aan '${exception_name}'"
 body: |
   Hallo,
 
@@ -19,6 +19,6 @@ body: |
 
   ${exception_observation}
 
-  Meld u aan op uw CISO Assistant-portaal om deze uitzondering te bekijken en te beheren: [Uitzondering bekijken](${exception_url})
+  Meld u aan op uw Ironclad Compliance-portaal om deze uitzondering te bekijken en te beheren: [Uitzondering bekijken](${exception_url})
 
   Bedankt.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Validatiedeadline over ${days} ${days_unit}"
+subject: "Ironclad Compliance: Validatiedeadline over ${days} ${days_unit}"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${validation_list}
 
-  Controleer en behandel deze verzoeken vóór de deadline: [Naar CISO Assistant](${ciso_assistant_url})
+  Controleer en behandel deze verzoeken vóór de deadline: [Naar Ironclad Compliance](${ciso_assistant_url})
 
   Bedankt.

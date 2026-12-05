@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Ausnahme '${exception_name}' hat jetzt den Status ${new_status}"
+subject: "Ironclad Compliance: Ausnahme '${exception_name}' hat jetzt den Status ${new_status}"
 body: |
   Hallo,
 
@@ -14,6 +14,6 @@ body: |
 
   ${exception_observation}
 
-  Melden Sie sich in Ihrem CISO-Assistant-Portal an, um diese Ausnahme anzuzeigen: [Ausnahme anzeigen](${exception_url})
+  Melden Sie sich in Ihrem Ironclad Compliance-Portal an, um diese Ausnahme anzuzeigen: [Ausnahme anzeigen](${exception_url})
 
   Vielen Dank.

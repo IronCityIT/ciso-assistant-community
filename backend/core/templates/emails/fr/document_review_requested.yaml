@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Le document '${document_name}' attend votre relecture"
+subject: "Ironclad Compliance: Le document '${document_name}' attend votre relecture"
 body: |
   Bonjour,
 
@@ -9,6 +9,6 @@ body: |
   - Résumé des modifications : ${change_summary}
   - Domaine : ${folder_name}
 
-  Connectez-vous à votre portail CISO Assistant pour l'approuver ou demander des modifications : [Accéder à CISO Assistant](${ciso_assistant_url})
+  Connectez-vous à votre portail Ironclad Compliance pour l'approuver ou demander des modifications : [Accéder à Ironclad Compliance](${ciso_assistant_url})
 
   Merci.

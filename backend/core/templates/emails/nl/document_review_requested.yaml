@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Document '${document_name}' wacht op uw beoordeling"
+subject: "Ironclad Compliance: Document '${document_name}' wacht op uw beoordeling"
 body: |
   Hallo,
 
@@ -9,6 +9,6 @@ body: |
   - Wijzigingssamenvatting: ${change_summary}
   - Domein: ${folder_name}
 
-  Meld u aan op uw CISO Assistant-portaal om het goed te keuren of wijzigingen aan te vragen: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw Ironclad Compliance-portaal om het goed te keuren of wijzigingen aan te vragen: [Naar Ironclad Compliance](${ciso_assistant_url})
 
   Bedankt.

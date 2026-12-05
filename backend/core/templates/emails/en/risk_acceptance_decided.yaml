@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Risk acceptance '${acceptance_name}': ${decision}"
+subject: "Ironclad Compliance: Risk acceptance '${acceptance_name}': ${decision}"
 body: |
   Hello,
 
@@ -11,6 +11,6 @@ body: |
   - Risk scenarios: ${risk_scenarios}
   - Domain: ${folder_name}
 
-  Log in to your CISO Assistant portal to view it: [Go to CISO Assistant](${ciso_assistant_url})
+  Log in to your Ironclad Compliance portal to view it: [Go to Ironclad Compliance](${ciso_assistant_url})
 
   Thank you.

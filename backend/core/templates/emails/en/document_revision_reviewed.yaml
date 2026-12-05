@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Document '${document_name}' (version ${version_number}): ${decision}"
+subject: "Ironclad Compliance: Document '${document_name}' (version ${version_number}): ${decision}"
 body: |
   Hello,
 
@@ -11,6 +11,6 @@ body: |
   - Reviewer comments: ${reviewer_comments}
   - Domain: ${folder_name}
 
-  Log in to your CISO Assistant portal to view it: [Go to CISO Assistant](${ciso_assistant_url})
+  Log in to your Ironclad Compliance portal to view it: [Go to Ironclad Compliance](${ciso_assistant_url})
 
   Thank you.

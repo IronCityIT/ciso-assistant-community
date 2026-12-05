@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Önhöz rendelték a(z) „${incident_name}” incidenst"
+subject: "Ironclad Compliance: Önhöz rendelték a(z) „${incident_name}” incidenst"
 body: |
   Tisztelt Felhasználó!
 
@@ -10,6 +10,6 @@ body: |
   - Állapot: ${incident_status}
   - Tartomány: ${folder_name}
 
-  Az incidens megtekintéséhez és kezeléséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  Az incidens megtekintéséhez és kezeléséhez jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: A(z) „${document_name}” dokumentum az Ön felülvizsgálatára vár"
+subject: "Ironclad Compliance: A(z) „${document_name}” dokumentum az Ön felülvizsgálatára vár"
 body: |
   Tisztelt Felhasználó!
 
@@ -9,6 +9,6 @@ body: |
   - Változások összefoglalása: ${change_summary}
   - Tartomány: ${folder_name}
 
-  A jóváhagyásához vagy változtatások kéréséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A jóváhagyásához vagy változtatások kéréséhez jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

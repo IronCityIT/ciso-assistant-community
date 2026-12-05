@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Het snelformulier '${response_name}' wacht op uw invoer"
+subject: "Ironclad Compliance: Het snelformulier '${response_name}' wacht op uw invoer"
 body: |
   Hallo,
 
@@ -8,6 +8,6 @@ body: |
   - Formulier: ${quick_form_name}
   - Vervaldatum: ${due_date}
 
-  Meld u aan op CISO Assistant om het in te vullen: [Formulier openen](${ciso_assistant_url}/quick-form-responses/${response_id})
+  Meld u aan op Ironclad Compliance om het in te vullen: [Formulier openen](${ciso_assistant_url}/quick-form-responses/${response_id})
 
   Bedankt.

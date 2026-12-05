@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Az Ön hozzárendelésének felülvizsgálati eredménye a(z) „${assessment_name}” auditon: ${decision}"
+subject: "Ironclad Compliance: Az Ön hozzárendelésének felülvizsgálati eredménye a(z) „${assessment_name}” auditon: ${decision}"
 body: |
   Tisztelt Felhasználó!
 
@@ -8,6 +8,6 @@ body: |
   - Döntés: ${decision}
   ${reviewer_observation}
 
-  A részletekért jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url}/auditee-dashboard)
+  A részletekért jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url}/auditee-dashboard)
 
   Köszönjük.

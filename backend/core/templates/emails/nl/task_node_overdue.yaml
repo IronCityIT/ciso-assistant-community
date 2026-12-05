@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Achterstallige taken (${task_count})"
+subject: "Ironclad Compliance: Achterstallige taken (${task_count})"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${task_list}
 
-  Meld u aan op uw CISO Assistant-portaal om deze taken af te ronden of bij te werken: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw Ironclad Compliance-portaal om deze taken af te ronden of bij te werken: [Naar Ironclad Compliance](${ciso_assistant_url})
 
   Bedankt.

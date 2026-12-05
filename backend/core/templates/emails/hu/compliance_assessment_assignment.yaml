@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Önhöz rendelték a(z) „${assessment_name}” auditot"
+subject: "Ironclad Compliance: Önhöz rendelték a(z) „${assessment_name}” auditot"
 body: |
   Tisztelt Felhasználó!
 
@@ -11,6 +11,6 @@ body: |
   - Határidő: ${assessment_due_date}
   - Tartomány: ${folder_name}
 
-  Az audit megtekintéséhez és kezeléséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  Az audit megtekintéséhez és kezeléséhez jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

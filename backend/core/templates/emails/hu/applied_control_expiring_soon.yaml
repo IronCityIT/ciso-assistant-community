@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${days_remaining} nap múlva lejáró kontroll"
+subject: "Ironclad Compliance: ${days_remaining} nap múlva lejáró kontroll"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${control_list}
 
-  A kontrollok áttekintéséhez és befejezéséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A kontrollok áttekintéséhez és befejezéséhez jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

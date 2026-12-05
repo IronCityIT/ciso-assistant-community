@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Uw opdracht voor '${assessment_name}' is gestart"
+subject: "Ironclad Compliance: Uw opdracht voor '${assessment_name}' is gestart"
 body: |
   Hallo,
 
@@ -8,6 +8,6 @@ body: |
   - Kader: ${framework_name}
   - Vervaldatum: ${due_date}
 
-  Meld u aan op uw CISO Assistant-portaal om met uw beoordeling te beginnen: [Naar CISO Assistant](${ciso_assistant_url}/auditee-dashboard)
+  Meld u aan op uw Ironclad Compliance-portaal om met uw beoordeling te beginnen: [Naar Ironclad Compliance](${ciso_assistant_url}/auditee-dashboard)
 
   Bedankt.

@@ -1,12 +1,12 @@
-subject: "Welkom bij CISO Assistant!"
+subject: "Welkom bij Ironclad Compliance!"
 body: |
-  <img src="https://intuitem.com/ciso-assistant.png" alt="CISO Assistant" width="200">
+  <img src="https://compliance.ironcityit.com/ironclad-logo.png" alt="Ironclad Compliance" width="200">
 
-  ## Welkom bij CISO Assistant!
+  ## Welkom bij Ironclad Compliance!
 
   **Uw alles-in-één GRC-beheerplatform**
 
-  U hebt toegang gekregen tot CISO Assistant. Gebruik de onderstaande link om uw wachtwoord in te stellen:
+  U hebt toegang gekregen tot Ironclad Compliance. Gebruik de onderstaande link om uw wachtwoord in te stellen:
 
   [Mijn wachtwoord instellen](${set_password_url})
 
@@ -17,7 +17,7 @@ body: |
 
   Hebt u of uw organisatie dit verzoek niet gedaan, dan kunt u deze e-mail negeren.
 
-  Meer informatie over CISO Assistant vindt u [hier](https://intuitem.com/).
+  Meer informatie over Ironclad Compliance vindt u [hier](https://intuitem.com/).
 
   Met vriendelijke groet,
-  Het CISO Assistant-team
+  Het Ironclad Compliance-team

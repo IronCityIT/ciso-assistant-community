@@ -1,4 +1,4 @@
-subject: "CISO Assistant: A(z) „${acceptance_name}” kockázatelfogadás az Ön döntésére vár"
+subject: "Ironclad Compliance: A(z) „${acceptance_name}” kockázatelfogadás az Ön döntésére vár"
 body: |
   Tisztelt Felhasználó!
 
@@ -9,6 +9,6 @@ body: |
   - Lejárati dátum: ${expiry_date}
   - Tartomány: ${folder_name}
 
-  Az elfogadásához vagy elutasításához jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  Az elfogadásához vagy elutasításához jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

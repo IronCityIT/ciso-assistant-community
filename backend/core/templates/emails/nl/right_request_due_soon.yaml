@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${request_count} verzoek(en) van betrokkenen te beantwoorden binnen ${days_remaining} dag(en)"
+subject: "Ironclad Compliance: ${request_count} verzoek(en) van betrokkenen te beantwoorden binnen ${days_remaining} dag(en)"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${request_list}
 
-  Artikel 12(3) AVG vereist een antwoord binnen één maand na ontvangst. [Open CISO Assistant](${ciso_assistant_url})
+  Artikel 12(3) AVG vereist een antwoord binnen één maand na ontvangst. [Open Ironclad Compliance](${ciso_assistant_url})
 
   Bedankt.

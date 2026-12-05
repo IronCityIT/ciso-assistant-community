@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Audit vervalt over ${days_remaining} ${days_remaining_unit}"
+subject: "Ironclad Compliance: Audit vervalt over ${days_remaining} ${days_remaining_unit}"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${assessment_list}
 
-  Meld u aan op uw CISO Assistant-portaal om deze audits te controleren en af te ronden: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw Ironclad Compliance-portaal om deze audits te controleren en af te ronden: [Naar Ironclad Compliance](${ciso_assistant_url})
 
   Bedankt.

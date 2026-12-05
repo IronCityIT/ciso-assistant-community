@@ -1,0 +1,31 @@
+name: Ironclad source branding checks
+on:
+  push:
+    branches: ['feature/ironclad-*']
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  brand-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node scripts/verify-ironclad-brand.mjs
+  frontend-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: corepack enable
+      - run: corepack pnpm install --frozen-lockfile
+      - run: corepack pnpm run check
+      - run: corepack pnpm run build

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Risicoacceptatie '${acceptance_name}' wacht op uw beslissing"
+subject: "Ironclad Compliance: Risicoacceptatie '${acceptance_name}' wacht op uw beslissing"
 body: |
   Hallo,
 
@@ -9,6 +9,6 @@ body: |
   - Vervaldatum: ${expiry_date}
   - Domein: ${folder_name}
 
-  Meld u aan op uw CISO Assistant-portaal om deze te accepteren of af te wijzen: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw Ironclad Compliance-portaal om deze te accepteren of af te wijzen: [Naar Ironclad Compliance](${ciso_assistant_url})
 
   Bedankt.

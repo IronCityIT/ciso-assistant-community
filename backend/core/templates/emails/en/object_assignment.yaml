@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Assigned to you: ${object_type} '${object_name}'"
+subject: "Ironclad Compliance: Assigned to you: ${object_type} '${object_name}'"
 body: |
   Hello,
 
@@ -8,6 +8,6 @@ body: |
   - Name: ${object_name}
   - Domain: ${folder_name}
 
-  Log in to your CISO Assistant portal to view it: [View this item](${object_url})
+  Log in to your Ironclad Compliance portal to view it: [View this item](${object_url})
 
   Thank you.

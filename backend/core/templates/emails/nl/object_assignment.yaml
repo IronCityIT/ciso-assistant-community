@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Aan u toegewezen: ${object_type} '${object_name}'"
+subject: "Ironclad Compliance: Aan u toegewezen: ${object_type} '${object_name}'"
 body: |
   Hallo,
 
@@ -8,6 +8,6 @@ body: |
   - Naam: ${object_name}
   - Domein: ${folder_name}
 
-  Meld u aan op uw CISO Assistant-portaal om het te bekijken: [Item bekijken](${object_url})
+  Meld u aan op uw Ironclad Compliance-portaal om het te bekijken: [Item bekijken](${object_url})
 
   Bedankt.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Security exception '${exception_name}' is now ${new_status}"
+subject: "Ironclad Compliance: Security exception '${exception_name}' is now ${new_status}"
 body: |
   Hello,
 
@@ -14,6 +14,6 @@ body: |
 
   ${exception_observation}
 
-  Log in to your CISO Assistant portal to view this security exception: [View this security exception](${exception_url})
+  Log in to your Ironclad Compliance portal to view this security exception: [View this security exception](${exception_url})
 
   Thank you.

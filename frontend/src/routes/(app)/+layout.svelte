@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { BRAND } from "#lib/brand";
 	import Kbd from '#lib/components/utils/Kbd.svelte';
 	import { run } from 'svelte/legacy';
 
@@ -165,7 +166,7 @@
 </script>
 
 <svelte:head>
-	<title>CISO Assistant | {safeTranslate(displayTitle)}</title>
+	<title>{BRAND.name} | {safeTranslate(displayTitle)}</title>
 </svelte:head>
 
 <!-- App Shell -->

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Elkezdődött az Ön hozzárendelése a(z) „${assessment_name}” auditon"
+subject: "Ironclad Compliance: Elkezdődött az Ön hozzárendelése a(z) „${assessment_name}” auditon"
 body: |
   Tisztelt Felhasználó!
 
@@ -8,6 +8,6 @@ body: |
   - Keretrendszer: ${framework_name}
   - Határidő: ${due_date}
 
-  Az értékelés megkezdéséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url}/auditee-dashboard)
+  Az értékelés megkezdéséhez jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url}/auditee-dashboard)
 
   Köszönjük.

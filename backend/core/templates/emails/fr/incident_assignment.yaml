@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Vous avez été affecté à '${incident_name}'"
+subject: "Ironclad Compliance: Vous avez été affecté à '${incident_name}'"
 body: |
   Bonjour,
 
@@ -10,6 +10,6 @@ body: |
   - Statut : ${incident_status}
   - Domaine : ${folder_name}
 
-  Connectez-vous à votre portail CISO Assistant pour consulter et gérer cet incident : [Accéder à CISO Assistant](${ciso_assistant_url})
+  Connectez-vous à votre portail Ironclad Compliance pour consulter et gérer cet incident : [Accéder à Ironclad Compliance](${ciso_assistant_url})
 
   Merci.

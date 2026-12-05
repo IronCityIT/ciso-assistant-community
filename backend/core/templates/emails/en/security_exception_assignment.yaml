@@ -1,4 +1,4 @@
-subject: "CISO Assistant: You have been assigned to '${exception_name}'"
+subject: "Ironclad Compliance: You have been assigned to '${exception_name}'"
 body: |
   Hello,
 
@@ -19,6 +19,6 @@ body: |
 
   ${exception_observation}
 
-  Log in to your CISO Assistant portal to view and manage this security exception: [View this security exception](${exception_url})
+  Log in to your Ironclad Compliance portal to view and manage this security exception: [View this security exception](${exception_url})
 
   Thank you.

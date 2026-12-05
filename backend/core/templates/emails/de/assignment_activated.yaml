@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Ihre Aufgabe für '${assessment_name}' hat begonnen"
+subject: "Ironclad Compliance: Ihre Aufgabe für '${assessment_name}' hat begonnen"
 body: |
   Hallo,
 
@@ -8,6 +8,6 @@ body: |
   - Referenzwerk: ${framework_name}
   - Fällig am: ${due_date}
 
-  Melden Sie sich in Ihrem CISO-Assistant-Portal an, um mit der Bearbeitung zu beginnen: [CISO Assistant öffnen](${ciso_assistant_url}/auditee-dashboard)
+  Melden Sie sich in Ihrem Ironclad Compliance-Portal an, um mit der Bearbeitung zu beginnen: [Ironclad Compliance öffnen](${ciso_assistant_url}/auditee-dashboard)
 
   Vielen Dank.

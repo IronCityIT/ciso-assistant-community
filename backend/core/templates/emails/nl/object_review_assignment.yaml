@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Toegevoegd als beoordelaar: ${object_type} '${object_name}'"
+subject: "Ironclad Compliance: Toegevoegd als beoordelaar: ${object_type} '${object_name}'"
 body: |
   Hallo,
 
@@ -8,6 +8,6 @@ body: |
   - Naam: ${object_name}
   - Domein: ${folder_name}
 
-  Meld u aan op uw CISO Assistant-portaal om het te beoordelen: [Item beoordelen](${object_url})
+  Meld u aan op uw Ironclad Compliance-portaal om het te beoordelen: [Item beoordelen](${object_url})
 
   Bedankt.

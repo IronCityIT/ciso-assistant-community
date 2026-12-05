@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${processing_count} Verarbeitung(en) mit Lücken im DSGVO-Verzeichnis"
+subject: "Ironclad Compliance: ${processing_count} Verarbeitung(en) mit Lücken im DSGVO-Verzeichnis"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${gap_list}
 
-  [CISO Assistant öffnen](${ciso_assistant_url})
+  [Ironclad Compliance öffnen](${ciso_assistant_url})
 
   Vielen Dank.

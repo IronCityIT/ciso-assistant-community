@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Önnek ${task_count} lejárt határidejű feladata van"
+subject: "Ironclad Compliance: Önnek ${task_count} lejárt határidejű feladata van"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${task_list}
 
-  A feladatok teljesítéséhez vagy frissítéséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A feladatok teljesítéséhez vagy frissítéséhez jelentkezzen be a Ironclad Complianceba: [A Ironclad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

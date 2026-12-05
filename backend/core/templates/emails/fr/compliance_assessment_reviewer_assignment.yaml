@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Vous avez été désigné relecteur de '${assessment_name}'"
+subject: "Ironclad Compliance: Vous avez été désigné relecteur de '${assessment_name}'"
 body: |
   Bonjour,
 
@@ -12,6 +12,6 @@ body: |
   - Date d'échéance : ${assessment_due_date}
   - Domaine : ${folder_name}
 
-  Connectez-vous à votre portail CISO Assistant pour relire cet audit : [Accéder à CISO Assistant](${ciso_assistant_url})
+  Connectez-vous à votre portail Ironclad Compliance pour relire cet audit : [Accéder à Ironclad Compliance](${ciso_assistant_url})
 
   Merci.

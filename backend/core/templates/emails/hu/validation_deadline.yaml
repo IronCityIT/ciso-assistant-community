@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${days} nap múlva esedékes validálási kérelem"
+subject: "Ironclad Compliance: ${days} nap múlva esedékes validálási kérelem"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${validation_list}
 
-  Tekintse át a kérelmeket, és intézkedjen a határidő előtt: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  Tekintse át a kérelmeket, és intézkedjen a határidő előtt: [A Ironclad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

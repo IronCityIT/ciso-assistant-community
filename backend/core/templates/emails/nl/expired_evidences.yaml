@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Bewijs verlopen sinds ${expired_since} ${expired_since_unit}"
+subject: "Ironclad Compliance: Bewijs verlopen sinds ${expired_since} ${expired_since_unit}"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${evidence_list}
 
-  Meld u aan op uw CISO Assistant-portaal om deze bewijzen te controleren en bij te werken: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw Ironclad Compliance-portaal om deze bewijzen te controleren en bij te werken: [Naar Ironclad Compliance](${ciso_assistant_url})
 
   Bedankt.
