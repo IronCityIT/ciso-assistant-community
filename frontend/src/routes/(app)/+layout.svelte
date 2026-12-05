@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { BRAND } from "#lib/brand";
+	import { BRAND } from '#lib/brand';
 	import Kbd from '#lib/components/utils/Kbd.svelte';
 	import { run } from 'svelte/legacy';
 

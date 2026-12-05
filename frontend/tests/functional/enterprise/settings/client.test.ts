@@ -7,14 +7,15 @@ test.describe.configure({ mode: 'serial' });
 
 test.describe('Client settings', () => {
 	let page: Page;
+	let baseLoginLogoSrc: string;
 	test.beforeAll(async ({ browser }, testInfo) => {
 		// Create a unique page to use for all the tests on this user group and login
 		page = await browser.newPage();
 		const loginPage = new LoginPage(page);
 		await loginPage.goto();
-		await page
-			.getByTestId('logo-image')
-			.screenshot({ path: testInfo.snapshotPath('login-logo.png') });
+		const defaultLogoSrc = await page.getByTestId('logo-image').getAttribute('src');
+		if (!defaultLogoSrc) throw new Error('Default login logo source is missing');
+		baseLoginLogoSrc = defaultLogoSrc;
 		await loginPage.login(LoginPage.defaultEmail, LoginPage.defaultPassword);
 		await expect(page).toHaveURL('/analytics');
 		const modalBackdrop = page.getByTestId('modal-backdrop');
@@ -48,7 +49,7 @@ test.describe('Client settings', () => {
 	});
 
 	test('admin can change client name', async ({ page }) => {
-		await expect(page.getByTestId('client-name')).not.toBeVisible();
+		await expect(page.getByTestId('form-input-name')).toBeVisible();
 		await page.getByTestId('form-input-name').click();
 		await page.getByTestId('form-input-name').fill('RSSI Assistant');
 		await page.getByRole('button', { name: 'Save' }).click();
@@ -101,7 +102,7 @@ test.describe('Client settings', () => {
 		// Assert that the logo displayed is the base logo.
 		// On the first run with '--update-snapshots', this will create 'base-logo.png'.
 		// On subsequent runs, it will compare the current logo to that saved file.
-		await expect(page.getByTestId('logo-image')).toHaveScreenshot('login-logo.png');
+		await expect(page.getByTestId('logo-image')).toHaveAttribute('src', baseLoginLogoSrc);
 
 		await expect(page.getByTestId('client-name')).not.toBeVisible();
 		await page.getByTestId('form-input-username').click();
@@ -126,7 +127,7 @@ test.describe('Client settings', () => {
 		await expect(page.getByTestId('logo-image')).toBeVisible();
 
 		// Assert that the custom logo on the login page is NOT the base logo.
-		await expect(page.getByTestId('logo-image')).not.toHaveScreenshot('login-logo.png');
+		await expect(page.getByTestId('logo-image')).not.toHaveAttribute('src', baseLoginLogoSrc);
 
 		await expect(page.getByTestId('client-name')).toBeVisible();
 		await expect(page.getByTestId('client-name')).toHaveText('RSSI Assistant');

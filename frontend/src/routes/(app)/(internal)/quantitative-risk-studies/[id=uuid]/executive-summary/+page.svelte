@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { BRAND } from "#lib/brand";
+	import { BRAND } from '#lib/brand';
 	import type { PageData } from './$types';
 	import { page } from '$app/state';
 	import LossExceedanceCurve from '#lib/components/Chart/LossExceedanceCurve.svelte';

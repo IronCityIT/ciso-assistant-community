@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { BRAND } from "#lib/brand";
+	import { BRAND } from '#lib/brand';
 	import type { ActionData, PageData } from './$types';
 	import Logo from '#lib/components/Logo/Logo.svelte';
 	import Greetings from './Greetings.svelte';

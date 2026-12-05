@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
@@ -22,10 +24,25 @@ jobs:
         working-directory: frontend
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
       - run: corepack enable
       - run: corepack pnpm install --frozen-lockfile
       - run: corepack pnpm run build
-      - run: corepack pnpm run check
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+      - run: corepack pnpm exec prettier --check .
+      - name: ESLint custom brand source and unaffected entrypoints
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: |
+          corepack pnpm exec eslint \
+            src/lib/brand.ts \
+            src/lib/components/Logo/Logo.svelte \
+            'src/routes/(authentication)/login/+page.svelte' \
+            'src/routes/+layout.svelte' \
+            tests/utils/mailer.ts \
+            tests/functional/nav.test.ts

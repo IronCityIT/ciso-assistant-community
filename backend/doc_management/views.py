@@ -110,7 +110,7 @@ class DocumentTemplateViewSet(BaseModelViewSet):
         return Response(result)
 
 
-from .serializers import DocumentContainerReadSerializer
+from .serializers import DocumentContainerReadSerializer  # noqa: E402
 
 logger = structlog.get_logger(__name__)
 
@@ -478,7 +478,7 @@ class DocumentContainerViewSet(PublishedReadMixin, BaseModelViewSet):
         folder_id = request.data.get("folder")
         try:
             folder = Folder.objects.get(id=folder_id)
-        except (Folder.DoesNotExist, DjangoValidationError, ValueError):
+        except Folder.DoesNotExist, DjangoValidationError, ValueError:
             return Response(
                 {"folder": "Required / not found."},
                 status=status.HTTP_400_BAD_REQUEST,
@@ -555,7 +555,7 @@ class DocumentContainerViewSet(PublishedReadMixin, BaseModelViewSet):
         folder_id = request.data.get("folder")
         try:
             folder = Folder.objects.get(id=folder_id)
-        except (Folder.DoesNotExist, DjangoValidationError, ValueError):
+        except Folder.DoesNotExist, DjangoValidationError, ValueError:
             return Response(
                 {"folder": "Required / not found."},
                 status=status.HTTP_400_BAD_REQUEST,
@@ -1001,7 +1001,7 @@ class DocumentAttachmentViewSet(PublishedReadMixin, BaseModelViewSet):
         """Serve the attachment file with correct content type."""
         try:
             pk_uuid = UUID(pk)
-        except (ValueError, AttributeError):
+        except ValueError, AttributeError:
             return Response(status=status.HTTP_400_BAD_REQUEST)
 
         object_ids_view = readable_ids(request.user, DocumentAttachment)
@@ -1066,7 +1066,7 @@ class DocumentRevisionViewSet(PublishedReadMixin, BaseModelViewSet):
         """Serve an uploaded revision's file (PDF inline, everything else download)."""
         try:
             pk_uuid = UUID(pk)
-        except (ValueError, AttributeError):
+        except ValueError, AttributeError:
             return Response(status=status.HTTP_400_BAD_REQUEST)
         object_ids_view = readable_ids(request.user, DocumentRevision)
 
@@ -1536,11 +1536,12 @@ class DocumentRevisionViewSet(PublishedReadMixin, BaseModelViewSet):
         """Return the configured client logo, or the Ironclad brand for Community."""
         try:
             from enterprise_core.models import ClientSettings
+
             cs = ClientSettings.objects.first()
             if cs and cs.logo:
                 return cs.logo_base64 or "", cs.logo_mime_type or ""
-        except Exception:
-            pass  # Community Edition has no ClientSettings dependency.
+        except ImportError:
+            pass  # Community Edition does not ship enterprise ClientSettings.
         return self._default_ironclad_logo()
 
     @staticmethod
