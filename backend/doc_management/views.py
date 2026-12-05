@@ -478,7 +478,7 @@ class DocumentContainerViewSet(PublishedReadMixin, BaseModelViewSet):
         folder_id = request.data.get("folder")
         try:
             folder = Folder.objects.get(id=folder_id)
-        except Folder.DoesNotExist, DjangoValidationError, ValueError:
+        except (Folder.DoesNotExist, DjangoValidationError, ValueError):
             return Response(
                 {"folder": "Required / not found."},
                 status=status.HTTP_400_BAD_REQUEST,
@@ -555,7 +555,7 @@ class DocumentContainerViewSet(PublishedReadMixin, BaseModelViewSet):
         folder_id = request.data.get("folder")
         try:
             folder = Folder.objects.get(id=folder_id)
-        except Folder.DoesNotExist, DjangoValidationError, ValueError:
+        except (Folder.DoesNotExist, DjangoValidationError, ValueError):
             return Response(
                 {"folder": "Required / not found."},
                 status=status.HTTP_400_BAD_REQUEST,
@@ -1001,7 +1001,7 @@ class DocumentAttachmentViewSet(PublishedReadMixin, BaseModelViewSet):
         """Serve the attachment file with correct content type."""
         try:
             pk_uuid = UUID(pk)
-        except ValueError, AttributeError:
+        except (ValueError, AttributeError):
             return Response(status=status.HTTP_400_BAD_REQUEST)
 
         object_ids_view = readable_ids(request.user, DocumentAttachment)
@@ -1066,7 +1066,7 @@ class DocumentRevisionViewSet(PublishedReadMixin, BaseModelViewSet):
         """Serve an uploaded revision's file (PDF inline, everything else download)."""
         try:
             pk_uuid = UUID(pk)
-        except ValueError, AttributeError:
+        except (ValueError, AttributeError):
             return Response(status=status.HTTP_400_BAD_REQUEST)
         object_ids_view = readable_ids(request.user, DocumentRevision)
 
@@ -1533,16 +1533,29 @@ class DocumentRevisionViewSet(PublishedReadMixin, BaseModelViewSet):
         return HTML(string=html_string, url_fetcher=_safe_url_fetcher).write_pdf()
 
     def _client_logo(self):
-        """Return (base64, mime_type) of the org logo, or ('', '') in the
-        community edition where ClientSettings is not installed."""
+        """Return the configured client logo, or the Ironclad brand for Community."""
         try:
             from enterprise_core.models import ClientSettings
+            cs = ClientSettings.objects.first()
+            if cs and cs.logo:
+                return cs.logo_base64 or "", cs.logo_mime_type or ""
         except Exception:
-            return "", ""
-        cs = ClientSettings.objects.first()
-        if not cs or not cs.logo:
-            return "", ""
-        return cs.logo_base64 or "", cs.logo_mime_type or ""
+            pass  # Community Edition has no ClientSettings dependency.
+        return self._default_ironclad_logo()
+
+    @staticmethod
+    def _default_ironclad_logo():
+        """Embed an in-repository PNG; PDF rendering never fetches a network logo."""
+        import base64
+        from pathlib import Path
+
+        logo_file = (
+            Path(__file__).resolve().parent
+            / "static"
+            / "doc_management"
+            / "ironclad-logo.png"
+        )
+        return base64.b64encode(logo_file.read_bytes()).decode("ascii"), "image/png"
 
     def _resolve_document_html(self, revision, context):
         """Render the document PDF HTML, preferring an active per-language

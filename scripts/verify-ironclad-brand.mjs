@@ -14,4 +14,12 @@ assert.match(read('frontend/src/routes/(authentication)/login/+page.svelte'), /B
 assert.match(read('frontend/src/routes/(app)/+layout.svelte'), /BRAND.name/);
 assert.match(read('frontend/src/routes/+layout.svelte'), /application-name/);
 assert.match(read('frontend/src/routes/(app)/setup-mfa/+page.svelte'), /CISO Assistant/);
-console.log('PASS: license, original logo, favicon, frontend, MFA compatibility');
+assert.equal(hash('backend/doc_management/static/doc_management/ironclad-logo.png'), hash('frontend/static/ironclad-logo.png'));
+assert.match(read('backend/doc_management/templates/doc_management/policy_document_pdf.html'), /logo_base64/);
+assert.match(read('backend/doc_management/templates/doc_management/policy_document_pdf.html'), /Iron City IT Advisors/);
+for (const file of ['first_connexion_email.html', 'first_connexion_email_sso.html', 'password_reset_email.html']) {
+  const html = read('backend/core/templates/registration/' + file);
+  assert.doesNotMatch(html, /data:image\/vnd\.microsoft\.icon;base64/);
+  assert.match(html, /ironclad-logo.png/);
+}
+console.log('PASS: source, original logo/favicon, reports, email templates, MFA compatibility and license');
