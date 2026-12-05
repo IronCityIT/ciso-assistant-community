@@ -22,4 +22,9 @@ for (const file of ['first_connexion_email.html', 'first_connexion_email_sso.htm
   assert.doesNotMatch(html, /data:image\/vnd\.microsoft\.icon;base64/);
   assert.match(html, /ironclad-logo.png/);
 }
+assert.match(read('backend/core/templates/tprm/third_party_email.html'), /ironclad-logo.png/);
+assert.doesNotMatch(read('backend/core/templates/tprm/third_party_email.html'), /data:image/);
+for (const file of ['authorization_form.html', 'authorization_refused.html']) {
+  assert.match(read('backend/iam/templates/idp/oidc/' + file), /Ironclad Compliance/);
+}
 console.log('PASS: source, original logo/favicon, reports, email templates, MFA compatibility and license');

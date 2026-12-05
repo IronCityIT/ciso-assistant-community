@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% translate "Authorize access" %} - CISO Assistant</title>
+  <title>{% translate "Authorize access" %} - Ironclad Compliance</title>
   <style>
-    body { font-family: system-ui, sans-serif; background: #f4f4f7; color: #1f2937; margin: 0; }
+    body { font-family: system-ui, sans-serif; background: #15120c; color: #1f2937; margin: 0; }
     .card { max-width: 480px; margin: 8vh auto; background: #fff; border-radius: 12px;
             padding: 2rem; box-shadow: 0 4px 24px rgba(0,0,0,.08); }
     h1 { font-size: 1.25rem; margin: 0 0 .5rem; }
@@ -23,13 +23,13 @@
     .note { margin: .75rem 0 0; font-size: .85rem; color: #6b7280; }
     .actions { display: flex; gap: .75rem; justify-content: flex-end; margin-top: 1.5rem; }
     button { border-radius: 8px; padding: .6rem 1.2rem; font-size: 1rem; cursor: pointer; }
-    .primary { background: #7c3aed; color: #fff; border: none; }
+    .primary { background: #b98926; color: #fff; border: none; }
     .secondary { background: #fff; color: #374151; border: 1px solid #d1d5db; }
   </style>
 </head>
 <body>
   <main class="card">
-    <h1>{% blocktranslate with name=client.name %}{{ name }} wants to access CISO Assistant{% endblocktranslate %}</h1>
+    <h1>{% blocktranslate with name=client.name %}{{ name }} wants to access Ironclad Compliance{% endblocktranslate %}</h1>
     <p class="who">{% blocktranslate with email=request.user.email %}Signed in as {{ email }}{% endblocktranslate %}</p>
     {% if self_registered %}
       <div class="warning">
