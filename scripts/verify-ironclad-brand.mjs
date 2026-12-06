@@ -27,4 +27,10 @@ assert.doesNotMatch(read('backend/core/templates/tprm/third_party_email.html'), 
 for (const file of ['authorization_form.html', 'authorization_refused.html']) {
   assert.match(read('backend/iam/templates/idp/oidc/' + file), /Ironclad Compliance/);
 }
+// Regression gate: the workflow must run the full frontend, never selected files only.
+const qualityWorkflow = read('.github/workflows/ironclad-brand-ci.yml');
+for (const command of ['lint', 'build', 'check', 'test:ci']) {
+  assert.match(qualityWorkflow, new RegExp('run: corepack pnpm run ' + command.replace(':', '\\:') + '(?:\\n|$)'));
+}
+assert.doesNotMatch(qualityWorkflow, /ESLint custom brand source and unaffected entrypoints/);
 console.log('PASS: source, original logo/favicon, reports, email templates, MFA compatibility and license');
