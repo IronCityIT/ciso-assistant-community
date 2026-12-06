@@ -33,4 +33,8 @@ for (const command of ['lint', 'build', 'check', 'test:ci']) {
   assert.match(qualityWorkflow, new RegExp('run: corepack pnpm run ' + command.replace(':', '\\:') + '(?:\\n|$)'));
 }
 assert.doesNotMatch(qualityWorkflow, /ESLint custom brand source and unaffected entrypoints/);
+assert.match(read('frontend/package.json'), /node scripts\/lint-full\.mjs/);
+assert.match(read('frontend/scripts/lint-full.mjs'), /ls-files/);
+assert.match(read('frontend/scripts/lint-full.mjs'), /--no-warn-ignored/);
+
 console.log('PASS: source, original logo/favicon, reports, email templates, MFA compatibility and license');
