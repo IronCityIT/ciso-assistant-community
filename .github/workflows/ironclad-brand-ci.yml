@@ -19,6 +19,9 @@ jobs:
       - run: node scripts/verify-ironclad-brand.mjs
   frontend-build:
     runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      NODE_OPTIONS: --max-old-space-size=6144
     defaults:
       run:
         working-directory: frontend
@@ -31,18 +34,11 @@ jobs:
           node-version: '24'
       - run: corepack enable
       - run: corepack pnpm install --frozen-lockfile
-      - run: corepack pnpm run build
-        env:
-          NODE_OPTIONS: --max-old-space-size=6144
-      - run: corepack pnpm exec prettier --check .
-      - name: ESLint custom brand source and unaffected entrypoints
-        env:
-          NODE_OPTIONS: --max-old-space-size=6144
-        run: |
-          corepack pnpm exec eslint \
-            src/lib/brand.ts \
-            src/lib/components/Logo/Logo.svelte \
-            'src/routes/(authentication)/login/+page.svelte' \
-            'src/routes/+layout.svelte' \
-            tests/utils/mailer.ts \
-            tests/functional/nav.test.ts
+      - name: Full frontend lint (all source, tests, and configuration)
+        run: corepack pnpm run lint
+      - name: Full frontend production build
+        run: corepack pnpm run build
+      - name: Full Svelte and TypeScript diagnostic gate
+        run: corepack pnpm run check
+      - name: Complete frontend unit test suite
+        run: corepack pnpm run test:ci
