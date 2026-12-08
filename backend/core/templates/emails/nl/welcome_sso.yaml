@@ -1,5 +1,7 @@
 subject: "Welkom bij IronClad Compliance!"
 body: |
+  <img src="${ciso_assistant_url}/ironclad-logo.png" alt="IronClad Compliance" width="200">
+
   ## Welkom bij IronClad Compliance!
 
   **Uw alles-in-één GRC-beheerplatform**

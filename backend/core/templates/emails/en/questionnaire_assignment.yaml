@@ -1,5 +1,7 @@
 subject: "IronClad Compliance: A questionnaire has been assigned to you"
 body: |
+  <img src="${ciso_assistant_url}/ironclad-logo.png" alt="IronClad Compliance" width="200">
+
   **Your all-in-one GRC Management Platform**
 
   Hello,
