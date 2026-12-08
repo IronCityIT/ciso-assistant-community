@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Nouvelle attribution : ${object_type} '${object_name}'"
+subject: "IronClad Compliance: Nouvelle attribution : ${object_type} '${object_name}'"
 body: |
   Bonjour,
 
@@ -8,6 +8,6 @@ body: |
   - Nom : ${object_name}
   - Domaine : ${folder_name}
 
-  Connectez-vous à votre portail CISO Assistant pour le consulter : [Consulter cet élément](${object_url})
+  Connectez-vous à votre portail IronClad Compliance pour le consulter : [Consulter cet élément](${object_url})
 
   Merci.

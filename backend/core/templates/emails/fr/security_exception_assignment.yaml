@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Vous avez été affecté à '${exception_name}'"
+subject: "IronClad Compliance: Vous avez été affecté à '${exception_name}'"
 body: |
   Bonjour,
 
@@ -19,6 +19,6 @@ body: |
 
   ${exception_observation}
 
-  Connectez-vous à votre portail CISO Assistant pour consulter et gérer cette dérogation de sécurité : [Consulter cette dérogation de sécurité](${exception_url})
+  Connectez-vous à votre portail IronClad Compliance pour consulter et gérer cette dérogation de sécurité : [Consulter cette dérogation de sécurité](${exception_url})
 
   Merci.

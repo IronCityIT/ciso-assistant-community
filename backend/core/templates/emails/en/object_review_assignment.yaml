@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Added as reviewer: ${object_type} '${object_name}'"
+subject: "IronClad Compliance: Added as reviewer: ${object_type} '${object_name}'"
 body: |
   Hello,
 
@@ -8,6 +8,6 @@ body: |
   - Name: ${object_name}
   - Domain: ${folder_name}
 
-  Log in to your CISO Assistant portal to review it: [Review this item](${object_url})
+  Log in to your IronClad Compliance portal to review it: [Review this item](${object_url})
 
   Thank you.

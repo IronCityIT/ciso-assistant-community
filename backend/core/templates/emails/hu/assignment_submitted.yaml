@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Beküldtek egy hozzárendelést a(z) „${assessment_name}” auditon"
+subject: "IronClad Compliance: Beküldtek egy hozzárendelést a(z) „${assessment_name}” auditon"
 body: |
   Tisztelt Felhasználó!
 
@@ -8,6 +8,6 @@ body: |
   - Beküldte: ${actor_names}
   - Értékelt követelmények száma: ${requirement_count}
 
-  A beküldött hozzárendelés felülvizsgálatához jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A beküldött hozzárendelés felülvizsgálatához jelentkezzen be a IronClad Complianceba: [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

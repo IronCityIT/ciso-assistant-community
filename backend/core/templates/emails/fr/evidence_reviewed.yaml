@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Preuve '${evidence_name}' : ${decision}"
+subject: "IronClad Compliance: Preuve '${evidence_name}' : ${decision}"
 body: |
   Bonjour,
 
@@ -9,6 +9,6 @@ body: |
   - Examinée par : ${actor_name}
   - Domaine : ${folder_name}
 
-  Connectez-vous à votre portail CISO Assistant pour la consulter : [Accéder à CISO Assistant](${ciso_assistant_url})
+  Connectez-vous à votre portail IronClad Compliance pour la consulter : [Accéder à IronClad Compliance](${ciso_assistant_url})
 
   Merci.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant : ${processing_count} traitement(s) présentant des manquements au registre RGPD"
+subject: "IronClad Compliance : ${processing_count} traitement(s) présentant des manquements au registre RGPD"
 body: |
   Bonjour,
 
@@ -6,6 +6,6 @@ body: |
 
   ${gap_list}
 
-  [Accéder à CISO Assistant](${ciso_assistant_url})
+  [Accéder à IronClad Compliance](${ciso_assistant_url})
 
   Merci.

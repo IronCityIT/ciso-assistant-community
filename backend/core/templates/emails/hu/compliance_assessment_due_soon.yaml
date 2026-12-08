@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${days_remaining} nap múlva esedékes audit"
+subject: "IronClad Compliance: ${days_remaining} nap múlva esedékes audit"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${assessment_list}
 
-  Az auditok áttekintéséhez és befejezéséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  Az auditok áttekintéséhez és befejezéséhez jelentkezzen be a IronClad Complianceba: [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

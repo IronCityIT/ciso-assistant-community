@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Önhöz rendelték a(z) „${control_name}” kontrollt"
+subject: "IronClad Compliance: Önhöz rendelték a(z) „${control_name}” kontrollt"
 body: |
   Tisztelt Felhasználó!
 
@@ -12,6 +12,6 @@ body: |
   - Várható befejezés: ${control_eta}
   - Tartomány: ${folder_name}
 
-  A kontroll megtekintéséhez és kezeléséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A kontroll megtekintéséhez és kezeléséhez jelentkezzen be a IronClad Complianceba: [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

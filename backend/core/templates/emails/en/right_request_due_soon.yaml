@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${request_count} data subject request(s) due in ${days_remaining} day(s)"
+subject: "IronClad Compliance: ${request_count} data subject request(s) due in ${days_remaining} day(s)"
 body: |
   Hello,
 
@@ -6,6 +6,6 @@ body: |
 
   ${request_list}
 
-  GDPR art. 12(3) requires an answer within one month of receipt. [Open CISO Assistant](${ciso_assistant_url})
+  GDPR art. 12(3) requires an answer within one month of receipt. [Open IronClad Compliance](${ciso_assistant_url})
 
   Thank you.

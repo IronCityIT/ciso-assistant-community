@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Als Gutachter hinzugefügt: ${object_type} '${object_name}'"
+subject: "IronClad Compliance: Als Gutachter hinzugefügt: ${object_type} '${object_name}'"
 body: |
   Hallo,
 

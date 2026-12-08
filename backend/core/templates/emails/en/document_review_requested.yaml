@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Document '${document_name}' awaits your review"
+subject: "IronClad Compliance: Document '${document_name}' awaits your review"
 body: |
   Hello,
 
@@ -9,6 +9,6 @@ body: |
   - Change summary: ${change_summary}
   - Domain: ${folder_name}
 
-  Log in to your CISO Assistant portal to approve it or request changes: [Go to CISO Assistant](${ciso_assistant_url})
+  Log in to your IronClad Compliance portal to approve it or request changes: [Go to IronClad Compliance](${ciso_assistant_url})
 
   Thank you.

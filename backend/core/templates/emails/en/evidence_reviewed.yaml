@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Evidence '${evidence_name}': ${decision}"
+subject: "IronClad Compliance: Evidence '${evidence_name}': ${decision}"
 body: |
   Hello,
 
@@ -9,6 +9,6 @@ body: |
   - Reviewed by: ${actor_name}
   - Domain: ${folder_name}
 
-  Log in to your CISO Assistant portal to view it: [Go to CISO Assistant](${ciso_assistant_url})
+  Log in to your IronClad Compliance portal to view it: [Go to IronClad Compliance](${ciso_assistant_url})
 
   Thank you.

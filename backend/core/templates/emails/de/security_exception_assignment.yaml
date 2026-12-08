@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Ihnen wurde '${exception_name}' zugewiesen"
+subject: "IronClad Compliance: Ihnen wurde '${exception_name}' zugewiesen"
 body: |
   Hallo,
 

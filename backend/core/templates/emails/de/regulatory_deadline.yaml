@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${deadline_count} regulatorische Meldefrist(en)"
+subject: "IronClad Compliance: ${deadline_count} regulatorische Meldefrist(en)"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${deadline_list}
 
-  Sobald eine Meldung an die Behörde gesendet wurde, erfassen Sie das Datum am Vorfall oder an der Datenpanne: [CISO Assistant öffnen](${ciso_assistant_url})
+  Sobald eine Meldung an die Behörde gesendet wurde, erfassen Sie das Datum am Vorfall oder an der Datenpanne: [IronClad Compliance öffnen](${ciso_assistant_url})
 
   Vielen Dank.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Uw opdracht voor '${assessment_name}' is ${decision}"
+subject: "IronClad Compliance: Uw opdracht voor '${assessment_name}' is ${decision}"
 body: |
   Hallo,
 
@@ -8,6 +8,6 @@ body: |
   - Beslissing: ${decision}
   ${reviewer_observation}
 
-  Meld u aan op uw CISO Assistant-portaal voor meer details: [Naar CISO Assistant](${ciso_assistant_url}/auditee-dashboard)
+  Meld u aan op uw IronClad Compliance-portaal voor meer details: [Naar IronClad Compliance](${ciso_assistant_url}/auditee-dashboard)
 
   Bedankt.

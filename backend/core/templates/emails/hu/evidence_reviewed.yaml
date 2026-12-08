@@ -1,4 +1,4 @@
-subject: "CISO Assistant: A(z) „${evidence_name}” bizonyíték: ${decision}"
+subject: "IronClad Compliance: A(z) „${evidence_name}” bizonyíték: ${decision}"
 body: |
   Tisztelt Felhasználó!
 
@@ -9,6 +9,6 @@ body: |
   - Felülvizsgálta: ${actor_name}
   - Tartomány: ${folder_name}
 
-  A megtekintéséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A megtekintéséhez jelentkezzen be a IronClad Complianceba: [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

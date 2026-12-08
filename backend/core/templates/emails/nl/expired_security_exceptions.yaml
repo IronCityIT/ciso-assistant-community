@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Uitzondering verlopen sinds ${expired_since} ${expired_since_unit}"
+subject: "IronClad Compliance: Uitzondering verlopen sinds ${expired_since} ${expired_since_unit}"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${exception_list}
 
-  Meld u aan op uw CISO Assistant-portaal om deze uitzonderingen te controleren en bij te werken: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw IronClad Compliance-portaal om deze uitzonderingen te controleren en bij te werken: [Naar IronClad Compliance](${ciso_assistant_url})
 
   Bedankt.

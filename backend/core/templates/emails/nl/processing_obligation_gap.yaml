@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${processing_count} verwerking(en) met tekortkomingen in het AVG-register"
+subject: "IronClad Compliance: ${processing_count} verwerking(en) met tekortkomingen in het AVG-register"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${gap_list}
 
-  [Open CISO Assistant](${ciso_assistant_url})
+  [Open IronClad Compliance](${ciso_assistant_url})
 
   Bedankt.

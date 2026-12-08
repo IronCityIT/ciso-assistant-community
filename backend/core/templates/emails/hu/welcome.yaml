@@ -1,12 +1,10 @@
-subject: "Üdvözöljük a CISO Assistantban!"
+subject: "Üdvözöljük a IronClad Complianceban!"
 body: |
-  <img src="https://intuitem.com/ciso-assistant.png" alt="CISO Assistant" width="200">
-
-  ## Üdvözöljük a CISO Assistantban!
+  ## Üdvözöljük a IronClad Complianceban!
 
   **Az Ön átfogó GRC-platformja**
 
-  Hozzáférést kapott a CISO Assistanthoz. Első lépésként állítsa be a jelszavát az alábbi hivatkozásra kattintva:
+  Hozzáférést kapott a IronClad Compliancehoz. Első lépésként állítsa be a jelszavát az alábbi hivatkozásra kattintva:
 
   [Jelszó beállítása](${set_password_url})
 
@@ -17,7 +15,7 @@ body: |
 
   Ha a hozzáférést nem Ön és nem is a szervezete kérte, ezt az e-mailt nyugodtan figyelmen kívül hagyhatja.
 
-  A CISO Assistantról [itt](https://intuitem.com/) tudhat meg többet.
+  A IronClad Complianceról [itt](https://ironcityit.com/) tudhat meg többet.
 
   Üdvözlettel:
-  a CISO Assistant csapata
+  a IronClad Compliance csapata

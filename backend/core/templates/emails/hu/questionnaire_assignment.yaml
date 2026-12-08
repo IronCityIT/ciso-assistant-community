@@ -1,7 +1,5 @@
-subject: "CISO Assistant: Önhöz rendeltek egy kérdőívet"
+subject: "IronClad Compliance: Önhöz rendeltek egy kérdőívet"
 body: |
-  <img src="https://intuitem.com/ciso-assistant.png" alt="CISO Assistant" width="200">
-
   **Az Ön átfogó GRC-platformja**
 
   Tisztelt Felhasználó!
@@ -14,4 +12,4 @@ body: |
   ${questionnaire_url}
 
   Üdvözlettel:
-  a CISO Assistant csapata
+  a IronClad Compliance csapata
