@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Újranyitották szerkesztésre az Ön hozzárendelését a(z) „${assessment_name}” auditon"
+subject: "IronClad Compliance: Újranyitották szerkesztésre az Ön hozzárendelését a(z) „${assessment_name}” auditon"
 body: |
   Tisztelt Felhasználó!
 

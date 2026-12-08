@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${deadline_count} hatósági bejelentési határidő"
+subject: "IronClad Compliance: ${deadline_count} hatósági bejelentési határidő"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${deadline_list}
 
-  Miután a bejelentést elküldték a hatóságnak, rögzítse a dátumát az incidensnél vagy az adatvédelmi incidensnél: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  Miután a bejelentést elküldték a hatóságnak, rögzítse a dátumát az incidensnél vagy az adatvédelmi incidensnél: [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

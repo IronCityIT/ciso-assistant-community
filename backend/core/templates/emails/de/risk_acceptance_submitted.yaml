@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Risikoakzeptanz '${acceptance_name}' wartet auf Ihre Entscheidung"
+subject: "IronClad Compliance: Risikoakzeptanz '${acceptance_name}' wartet auf Ihre Entscheidung"
 body: |
   Hallo,
 
@@ -9,6 +9,6 @@ body: |
   - Ablaufdatum: ${expiry_date}
   - Bereich: ${folder_name}
 
-  Melden Sie sich in Ihrem CISO-Assistant-Portal an, um sie zu akzeptieren oder abzulehnen: [CISO Assistant öffnen](${ciso_assistant_url})
+  Melden Sie sich in Ihrem CISO-Assistant-Portal an, um sie zu akzeptieren oder abzulehnen: [IronClad Compliance öffnen](${ciso_assistant_url})
 
   Vielen Dank.

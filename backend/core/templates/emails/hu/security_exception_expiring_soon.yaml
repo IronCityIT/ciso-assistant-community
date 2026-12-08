@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${days_remaining} nap múlva lejáró biztonsági kivétel"
+subject: "IronClad Compliance: ${days_remaining} nap múlva lejáró biztonsági kivétel"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${exception_list}
 
-  A biztonsági kivételek áttekintéséhez és frissítéséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A biztonsági kivételek áttekintéséhez és frissítéséhez jelentkezzen be a IronClad Complianceba: [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

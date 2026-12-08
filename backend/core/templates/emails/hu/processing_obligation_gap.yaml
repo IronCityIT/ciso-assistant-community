@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${processing_count} adatkezelés GDPR-nyilvántartása hiányos"
+subject: "IronClad Compliance: ${processing_count} adatkezelés GDPR-nyilvántartása hiányos"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${gap_list}
 
-  [A CISO Assistant megnyitása](${ciso_assistant_url})
+  [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

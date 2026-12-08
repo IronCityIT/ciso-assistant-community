@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Document '${document_name}' (version ${version_number}) : ${decision}"
+subject: "IronClad Compliance: Document '${document_name}' (version ${version_number}) : ${decision}"
 body: |
   Bonjour,
 
@@ -11,6 +11,6 @@ body: |
   - Commentaires du relecteur : ${reviewer_comments}
   - Domaine : ${folder_name}
 
-  Connectez-vous à votre portail CISO Assistant pour la consulter : [Accéder à CISO Assistant](${ciso_assistant_url})
+  Connectez-vous à votre portail IronClad Compliance pour la consulter : [Accéder à IronClad Compliance](${ciso_assistant_url})
 
   Merci.

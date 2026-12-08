@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Uw opdracht voor '${assessment_name}' is heropend voor bewerking"
+subject: "IronClad Compliance: Uw opdracht voor '${assessment_name}' is heropend voor bewerking"
 body: |
   Hallo,
 

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${deadline_count} regulatory notification deadline(s)"
+subject: "IronClad Compliance: ${deadline_count} regulatory notification deadline(s)"
 body: |
   Hello,
 
@@ -6,6 +6,6 @@ body: |
 
   ${deadline_list}
 
-  Once a notification is sent to the authority, record its date on the incident or the data breach: [Open CISO Assistant](${ciso_assistant_url})
+  Once a notification is sent to the authority, record its date on the incident or the data breach: [Open IronClad Compliance](${ciso_assistant_url})
 
   Thank you.

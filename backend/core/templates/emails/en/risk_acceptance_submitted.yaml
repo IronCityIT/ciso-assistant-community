@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Risk acceptance '${acceptance_name}' awaits your decision"
+subject: "IronClad Compliance: Risk acceptance '${acceptance_name}' awaits your decision"
 body: |
   Hello,
 
@@ -9,6 +9,6 @@ body: |
   - Expiry date: ${expiry_date}
   - Domain: ${folder_name}
 
-  Log in to your CISO Assistant portal to accept or reject it: [Go to CISO Assistant](${ciso_assistant_url})
+  Log in to your IronClad Compliance portal to accept or reject it: [Go to IronClad Compliance](${ciso_assistant_url})
 
   Thank you.

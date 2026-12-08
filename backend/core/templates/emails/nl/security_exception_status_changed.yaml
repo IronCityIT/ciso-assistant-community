@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Uitzondering '${exception_name}' heeft nu de status ${new_status}"
+subject: "IronClad Compliance: Uitzondering '${exception_name}' heeft nu de status ${new_status}"
 body: |
   Hallo,
 
@@ -14,6 +14,6 @@ body: |
 
   ${exception_observation}
 
-  Meld u aan op uw CISO Assistant-portaal om deze uitzondering te bekijken: [Uitzondering bekijken](${exception_url})
+  Meld u aan op uw IronClad Compliance-portaal om deze uitzondering te bekijken: [Uitzondering bekijken](${exception_url})
 
   Bedankt.

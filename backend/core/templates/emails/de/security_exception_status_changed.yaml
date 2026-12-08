@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Ausnahme '${exception_name}' hat jetzt den Status ${new_status}"
+subject: "IronClad Compliance: Ausnahme '${exception_name}' hat jetzt den Status ${new_status}"
 body: |
   Hallo,
 

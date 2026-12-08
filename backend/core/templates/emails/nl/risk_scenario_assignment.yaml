@@ -1,4 +1,4 @@
-subject: "CISO Assistant: U bent toegewezen aan '${scenario_name}'"
+subject: "IronClad Compliance: U bent toegewezen aan '${scenario_name}'"
 body: |
   Hallo,
 
@@ -11,6 +11,6 @@ body: |
   - Behandeling: ${scenario_treatment}
   - Domein: ${folder_name}
 
-  Meld u aan op uw CISO Assistant-portaal om dit risicoscenario te bekijken en te beheren: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw IronClad Compliance-portaal om dit risicoscenario te bekijken en te beheren: [Naar IronClad Compliance](${ciso_assistant_url})
 
   Bedankt.

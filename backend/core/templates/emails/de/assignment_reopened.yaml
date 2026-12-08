@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Ihre Aufgabe für '${assessment_name}' wurde zur Überarbeitung zurückgegeben"
+subject: "IronClad Compliance: Ihre Aufgabe für '${assessment_name}' wurde zur Überarbeitung zurückgegeben"
 body: |
   Hallo,
 

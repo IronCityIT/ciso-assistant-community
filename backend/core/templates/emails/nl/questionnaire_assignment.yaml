@@ -1,7 +1,5 @@
-subject: "CISO Assistant: Er is een vragenlijst aan u toegewezen"
+subject: "IronClad Compliance: Er is een vragenlijst aan u toegewezen"
 body: |
-  <img src="https://intuitem.com/ciso-assistant.png" alt="CISO Assistant" width="200">
-
   **Uw alles-in-één GRC-beheerplatform**
 
   Hallo,
@@ -14,4 +12,4 @@ body: |
   ${questionnaire_url}
 
   Met vriendelijke groet,
-  Het CISO Assistant-team
+  Het IronClad Compliance-team

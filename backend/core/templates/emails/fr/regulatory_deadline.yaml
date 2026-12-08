@@ -1,4 +1,4 @@
-subject: "CISO Assistant : ${deadline_count} échéance(s) de notification réglementaire"
+subject: "IronClad Compliance : ${deadline_count} échéance(s) de notification réglementaire"
 body: |
   Bonjour,
 
@@ -6,6 +6,6 @@ body: |
 
   ${deadline_list}
 
-  Une fois la notification envoyée à l'autorité, enregistrez sa date sur l'incident ou la violation de données : [Accéder à CISO Assistant](${ciso_assistant_url})
+  Une fois la notification envoyée à l'autorité, enregistrez sa date sur l'incident ou la violation de données : [Accéder à IronClad Compliance](${ciso_assistant_url})
 
   Merci.

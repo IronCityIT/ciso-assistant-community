@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Verlopen beheersmaatregelen (${control_count})"
+subject: "IronClad Compliance: Verlopen beheersmaatregelen (${control_count})"
 body: |
   Hallo,
 
@@ -7,6 +7,6 @@ body: |
   ${control_list}
 
   Deze herinnering stopt zodra de beheersmaatregel als actief is gemarkeerd of de ETA is bijgewerkt.
-  Meld u aan op uw CISO Assistant-portaal en open 'Mijn opdrachten' om direct naar uw beheersmaatregelen te gaan: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw IronClad Compliance-portaal en open 'Mijn opdrachten' om direct naar uw beheersmaatregelen te gaan: [Naar IronClad Compliance](${ciso_assistant_url})
 
   Bedankt.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${days_remaining} nap múlva esedékes feladat"
+subject: "IronClad Compliance: ${days_remaining} nap múlva esedékes feladat"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${task_list}
 
-  A feladatok áttekintéséhez és teljesítéséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A feladatok áttekintéséhez és teljesítéséhez jelentkezzen be a IronClad Complianceba: [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Felülvizsgálóként hozzáadva: ${object_type} „${object_name}”"
+subject: "IronClad Compliance: Felülvizsgálóként hozzáadva: ${object_type} „${object_name}”"
 body: |
   Tisztelt Felhasználó!
 
@@ -8,6 +8,6 @@ body: |
   - Név: ${object_name}
   - Tartomány: ${folder_name}
 
-  A felülvizsgálatához jelentkezzen be a CISO Assistantba: [Az elem felülvizsgálata](${object_url})
+  A felülvizsgálatához jelentkezzen be a IronClad Complianceba: [Az elem felülvizsgálata](${object_url})
 
   Köszönjük.

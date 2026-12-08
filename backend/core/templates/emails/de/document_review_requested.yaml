@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Dokument '${document_name}' wartet auf Ihre Prüfung"
+subject: "IronClad Compliance: Dokument '${document_name}' wartet auf Ihre Prüfung"
 body: |
   Hallo,
 
@@ -9,6 +9,6 @@ body: |
   - Zusammenfassung der Änderungen: ${change_summary}
   - Bereich: ${folder_name}
 
-  Melden Sie sich in Ihrem CISO-Assistant-Portal an, um sie zu genehmigen oder Änderungen anzufordern: [CISO Assistant öffnen](${ciso_assistant_url})
+  Melden Sie sich in Ihrem CISO-Assistant-Portal an, um sie zu genehmigen oder Änderungen anzufordern: [IronClad Compliance öffnen](${ciso_assistant_url})
 
   Vielen Dank.

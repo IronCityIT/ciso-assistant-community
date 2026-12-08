@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${contract_count} szerződés ${days_remaining} nap múlva lejár"
+subject: "IronClad Compliance: ${contract_count} szerződés ${days_remaining} nap múlva lejár"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${contract_list}
 
-  Tekintse át a megújításukat és a beszállító megfelelőségét: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  Tekintse át a megújításukat és a beszállító megfelelőségét: [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

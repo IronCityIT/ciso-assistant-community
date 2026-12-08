@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${contract_count} Vertrag/Verträge laufen in ${days_remaining} Tag(en) ab"
+subject: "IronClad Compliance: ${contract_count} Vertrag/Verträge laufen in ${days_remaining} Tag(en) ab"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${contract_list}
 
-  Bitte prüfen Sie die Verlängerung und die Konformität des Lieferanten: [CISO Assistant öffnen](${ciso_assistant_url})
+  Bitte prüfen Sie die Verlängerung und die Konformität des Lieferanten: [IronClad Compliance öffnen](${ciso_assistant_url})
 
   Vielen Dank.

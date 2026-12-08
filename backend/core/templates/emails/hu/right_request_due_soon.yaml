@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${request_count} érintetti kérelem ${days_remaining} nap múlva esedékes"
+subject: "IronClad Compliance: ${request_count} érintetti kérelem ${days_remaining} nap múlva esedékes"
 body: |
   Tisztelt Felhasználó!
 
@@ -6,6 +6,6 @@ body: |
 
   ${request_list}
 
-  A GDPR 12. cikkének (3) bekezdése szerint a kérelem beérkezésétől számított egy hónapon belül választ kell adni. [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A GDPR 12. cikkének (3) bekezdése szerint a kérelem beérkezésétől számított egy hónapon belül választ kell adni. [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: A(z) „${acceptance_name}” kockázatelfogadás: ${decision}"
+subject: "IronClad Compliance: A(z) „${acceptance_name}” kockázatelfogadás: ${decision}"
 body: |
   Tisztelt Felhasználó!
 
@@ -11,6 +11,6 @@ body: |
   - Kockázati forgatókönyvek: ${risk_scenarios}
   - Tartomány: ${folder_name}
 
-  A megtekintéséhez jelentkezzen be a CISO Assistantba: [A CISO Assistant megnyitása](${ciso_assistant_url})
+  A megtekintéséhez jelentkezzen be a IronClad Complianceba: [A IronClad Compliance megnyitása](${ciso_assistant_url})
 
   Köszönjük.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Taak vervalt over ${days_remaining} ${days_remaining_unit}"
+subject: "IronClad Compliance: Taak vervalt over ${days_remaining} ${days_remaining_unit}"
 body: |
   Hallo,
 
@@ -6,6 +6,6 @@ body: |
 
   ${task_list}
 
-  Meld u aan op uw CISO Assistant-portaal om deze taken te controleren en af te ronden: [Naar CISO Assistant](${ciso_assistant_url})
+  Meld u aan op uw IronClad Compliance-portaal om deze taken te controleren en af te ronden: [Naar IronClad Compliance](${ciso_assistant_url})
 
   Bedankt.

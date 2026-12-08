@@ -1,4 +1,4 @@
-subject: "CISO Assistant: Önhöz rendelve: ${object_type} „${object_name}”"
+subject: "IronClad Compliance: Önhöz rendelve: ${object_type} „${object_name}”"
 body: |
   Tisztelt Felhasználó!
 
@@ -8,6 +8,6 @@ body: |
   - Név: ${object_name}
   - Tartomány: ${folder_name}
 
-  A megtekintéséhez jelentkezzen be a CISO Assistantba: [Az elem megtekintése](${object_url})
+  A megtekintéséhez jelentkezzen be a IronClad Complianceba: [Az elem megtekintése](${object_url})
 
   Köszönjük.

@@ -1,4 +1,4 @@
-subject: "CISO Assistant: ${processing_count} processing activit(ies) with GDPR record gaps"
+subject: "IronClad Compliance: ${processing_count} processing activit(ies) with GDPR record gaps"
 body: |
   Hello,
 
@@ -6,6 +6,6 @@ body: |
 
   ${gap_list}
 
-  [Open CISO Assistant](${ciso_assistant_url})
+  [Open IronClad Compliance](${ciso_assistant_url})
 
   Thank you.
